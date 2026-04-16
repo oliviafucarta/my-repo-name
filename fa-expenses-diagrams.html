@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FA-Expenses Plugin: User Flow Diagrams</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            border-bottom: 2px solid #e0e0e0;
+            background: #f9f9f9;
+        }
+
+        .tab-button {
+            flex: 1;
+            min-width: 120px;
+            padding: 16px;
+            background: #f9f9f9;
+            border: none;
+            border-bottom: 3px solid transparent;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .tab-button:hover {
+            background: #f0f0f0;
+            color: #667eea;
+        }
+
+        .tab-button.active {
+            border-bottom-color: #667eea;
+            color: #667eea;
+            background: white;
+        }
+
+        .content {
+            padding: 40px;
+            display: none;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        .skill-title {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 10px;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+
+        .skill-description {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .mermaid {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+
+        .legend {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            padding: 20px;
+            background: #f0f4ff;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .legend-item {
+            font-size: 13px;
+            color: #555;
+        }
+
+        .legend-item strong {
+            color: #333;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            padding: 20px 40px;
+            background: #f5f5f5;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            .tab-button {
+                min-width: 80px;
+                padding: 12px 8px;
+                font-size: 12px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚙️ FA-Expenses Plugin</h1>
+            <p>Complete User Flow Diagrams for All 9 Skills</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="switchTab(0)">1. Tutorial</button>
+            <button class="tab-button" onclick="switchTab(1)">2. Queue</button>
+            <button class="tab-button" onclick="switchTab(2)">3. Dashboard</button>
+            <button class="tab-button" onclick="switchTab(3)">4. Lookup</button>
+            <button class="tab-button" onclick="switchTab(4)">5. Lifecycle</button>
+            <button class="tab-button" onclick="switchTab(5)">6. Research</button>
+            <button class="tab-button" onclick="switchTab(6)">7. Prepare</button>
+            <button class="tab-button" onclick="switchTab(7)">8. Visualize</button>
+            <button class="tab-button" onclick="switchTab(8)">9. Core</button>
+        </div>
+
+        <!-- Skill 1: Tutorial -->
+        <div class="content active">
+            <h2 class="skill-title">Skill 1: Tutorial</h2>
+            <p class="skill-description">Interactive tutorial with 5 sections and user-controlled pausing</p>
+            <div class="mermaid">
+graph TD
+    A["Welcome"] --> B["Verify Setup"]
+    B --> C{Auth OK?}
+    C -->|No| D["Stop & Ask"]
+    C -->|Yes| E["What Plugin Does"]
+    E --> F["How to Use"]
+    F --> G["Demo Section 4"]
+    G --> G1["4a: List Expenses"]
+    G1 --> G1A{User Action?}
+    G1A -->|Research| G2["4b: Research"]
+    G1A -->|Skip| H["Wrap-Up"]
+    G2 --> G2B{User Action?}
+    G2B -->|Prepare| G3["4c: Prepare"]
+    G3 --> G3C{Submit?}
+    G3C -->|Yes| H
+    H --> I["End"]
+
+    style G1 fill:#fff9c4
+    style G2 fill:#fff9c4
+    style G3 fill:#fff9c4
+    style H fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>5 Sections:</strong> Welcome, Verify, Overview, How-to, Demo</div>
+                <div class="legend-item"><strong>3 Demo Substeps:</strong> List, Research, Prepare with pause points</div>
+                <div class="legend-item"><strong>User Control:</strong> Jump between steps or wrap up anytime</div>
+                <div class="legend-item"><strong>Output:</strong> Creates .tutorial-seen flag after completion</div>
+            </div>
+        </div>
+
+        <!-- Skill 2: Expense Queue -->
+        <div class="content">
+            <h2 class="skill-title">Skill 2: Expense Queue</h2>
+            <p class="skill-description">Read-only queue with 5 gates and SLA computation</p>
+            <div class="mermaid">
+graph TD
+    A["Gate 0: Auth & Identity"] --> B{Authenticated?}
+    B -->|No| B1["Run login"]
+    B -->|Yes| C["Gate 1: Fetch Workflows"]
+    B1 --> C
+    C --> D{Paginate?}
+    D -->|>100| E["Fetch all pages"]
+    D -->|<100| F["Gate 2: Fetch Details"]
+    E --> F
+    F --> G["Gate 3: Build Table"]
+    G --> G1["Compute SLA"]
+    G1 --> G2["Sort by status & time"]
+    G2 --> H["Gate 4: Next Actions"]
+    H --> I["Display Options"]
+    I --> J["End"]
+
+    style A fill:#e3f2fd
+    style C fill:#e3f2fd
+    style F fill:#e3f2fd
+    style G fill:#e3f2fd
+    style H fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>5 Gates:</strong> Auth, Fetch Workflows, Fetch Details, Build Table, Next Actions</div>
+                <div class="legend-item"><strong>SLA States:</strong> Overdue Xd, Overdue Xh, Xh left, Xd left, or —</div>
+                <div class="legend-item"><strong>Sort:</strong> Pending Carta first, then Customer, by created_at desc</div>
+                <div class="legend-item"><strong>Output:</strong> Queue table with 20 rows + summary count</div>
+            </div>
+        </div>
+
+        <!-- Skill 3: Dashboard -->
+        <div class="content">
+            <h2 class="skill-title">Skill 3: Expense Dashboard</h2>
+            <p class="skill-description">Read-only report with 4 steps and KPI summary</p>
+            <div class="mermaid">
+graph TD
+    A["Step 1: Identify Firm"] --> B{Firm Found?}
+    B -->|No| B1["Ask user"]
+    B -->|Yes| C["Step 2: Fetch Expenses"]
+    B1 --> C
+    C --> D{Results?}
+    D -->|Empty| D1["No expenses found"]
+    D -->|Data| E["Step 3: Compute Summary"]
+    E --> F["Count states & total amounts"]
+    F --> G["Identify aging >7d"]
+    G --> H["Step 4: Render Dashboard"]
+    H --> H1["Display 6 mandatory sections"]
+    H1 --> I["End"]
+
+    style C fill:#e8f5e9
+    style E fill:#e8f5e9
+    style H fill:#fff9c4
+    style I fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>Mandatory Sections:</strong> Header, KPI, Summary, Top 20, Aging, Breakdown</div>
+                <div class="legend-item"><strong>Optimization:</strong> Python filter reduces 1MB to ~50KB payload</div>
+                <div class="legend-item"><strong>Aging Alert:</strong> Flags >7 day old expenses by state</div>
+                <div class="legend-item"><strong>Security:</strong> HTML-escapes all vendor names and notes</div>
+            </div>
+        </div>
+
+        <!-- Skill 4: Expense Lookup -->
+        <div class="content">
+            <h2 class="skill-title">Skill 4: Expense Lookup (Sub-skill)</h2>
+            <p class="skill-description">Shared sub-skill with 3 steps and 5 resolution paths</p>
+            <div class="mermaid">
+graph TD
+    A["Step 1: Auth Check"] --> B{Auth OK?}
+    B -->|No| B1["Run login"]
+    B -->|Yes| C["Step 2: Resolve Expense"]
+    B1 --> C
+    C --> C1{Path 2a: JSON Context?}
+    C1 -->|Yes| D["Use JSON"]
+    C1 -->|No| C2{Path 2b: Workflow ID?}
+    C2 -->|Yes| E["Get workflow"]
+    C2 -->|No| C3{Path 2c: UUID?}
+    C3 -->|Yes| F["List by ID"]
+    C3 -->|No| C4{Path 2d: Firm?}
+    C4 -->|Yes| G["Search & pick"]
+    C4 -->|No| H["Path 2e: Ask user"]
+    D --> I["Step 3: Output"]
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+    I --> J["Display Canonical Name & Amount"]
+    J --> K["End"]
+
+    style I fill:#fff9c4
+    style J fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>5 Paths:</strong> Context JSON, Workflow ID, Expense UUID, Firm, Ask User</div>
+                <div class="legend-item"><strong>Canonical Rules:</strong> vendor.name or vendor_request.proposed_legal_name</div>
+                <div class="legend-item"><strong>Amount:</strong> requested_amount or sum of allocations</div>
+                <div class="legend-item"><strong>Used By:</strong> All 8 other skills as mandatory sub-skill</div>
+            </div>
+        </div>
+
+        <!-- Skill 5: Lifecycle -->
+        <div class="content">
+            <h2 class="skill-title">Skill 5: Expense Lifecycle</h2>
+            <p class="skill-description">Read-only timeline showing state transitions</p>
+            <div class="mermaid">
+graph TD
+    A["Step 1: Invoke Lookup"] --> B["Step 2: Extract Timeline"]
+    B --> B1["Draft: created_at"]
+    B1 --> B2["Prepared: prepared_at"]
+    B2 --> B3["Resolve prepared_by user"]
+    B3 --> C["Step 3: Render Timeline"]
+    C --> C1["Summary table"]
+    C1 --> C2["State progression"]
+    C2 --> C3["Status by step"]
+    C3 --> D["End"]
+
+    style B fill:#e1f5ff
+    style C fill:#fff9c4
+    style D fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>Timeline States:</strong> Draft → Prepared → Submitted → Approved → Completed</div>
+                <div class="legend-item"><strong>Date Availability:</strong> Only created_at and prepared_at have timestamps</div>
+                <div class="legend-item"><strong>Participants:</strong> prepared_by (name resolved), wire_approver</div>
+                <div class="legend-item"><strong>Key Fields:</strong> Invoice #, Payment Type, Processing Date, Urgency</div>
+            </div>
+        </div>
+
+        <!-- Skill 6: Research -->
+        <div class="content">
+            <h2 class="skill-title">Skill 6: Expense Research</h2>
+            <p class="skill-description">Read-only research with 4 gates and 8 pre-payment checks</p>
+            <div class="mermaid">
+graph TD
+    A["Gate 1: Resolve Expense"] --> B["Gate 2: Run 8 Checks"]
+    B --> C["Check 1: Wire Instructions"]
+    C --> D["Check 2: Prior Payments"]
+    D --> E["Check 3: Duplicates"]
+    E --> F["Check 4: Invoice Verify"]
+    F --> G["Check 5: W-9 Status"]
+    G --> H["Check 6: Client Notes"]
+    H --> I["Check 7: Email Inst"]
+    I --> J["Check 8: Urgency"]
+    J --> K["Gate 3: Render Report"]
+    K --> L["Recommendation Logic"]
+    L --> M{Blocked?}
+    M -->|Yes| N["❌ Blocked"]
+    M -->|No| O{Review?}
+    O -->|Yes| P["⚠ Review Needed"]
+    O -->|No| Q["✅ Ready to Prepare"]
+    N --> R["Gate 4: Next Steps"]
+    P --> R
+    Q --> R
+    R --> S["End"]
+
+    style C fill:#fff9c4
+    style J fill:#fff9c4
+    style L fill:#fff9c4
+    style K fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>8 Checks:</strong> Wire, Prior Payments, Duplicate, Invoice, W-9, CNotes, Email, Urgency</div>
+                <div class="legend-item"><strong>Check Sources:</strong> Attachments, Treasury Cases, Email Body, Invoice PDF</div>
+                <div class="legend-item"><strong>Recommendation:</strong> ❌ if Check 1 fails, ⚠ if 3/4/6 fail, ✅ otherwise</div>
+                <div class="legend-item"><strong>Output:</strong> Detailed research report with 8-check table and next steps</div>
+            </div>
+        </div>
+
+        <!-- Skill 7: Prepare -->
+        <div class="content">
+            <h2 class="skill-title">Skill 7: Prepare Expense</h2>
+            <p class="skill-description">Write skill with 5 main steps including invoice ingestion and submit</p>
+            <div class="mermaid">
+graph TD
+    A["Step 0: CLI Setup"] --> B["Step 1: Identify Firm"]
+    B --> C["Step 2: Ingest Invoice"]
+    C --> C1{Path 2a or 2b?}
+    C1 -->|Workflow| C2["Batch fetch"]
+    C1 -->|Upload| C3["Create document"]
+    C2 --> D["Step 3: Match Vendor"]
+    C3 --> D
+    D --> D1["All-in-one research fetch"]
+    D1 --> D2{Red Flags?}
+    D2 -->|Yes| D3["Invoke Research"]
+    D2 -->|No| E["Step 4: Propose"]
+    D3 --> E
+    E --> F{User Confirm?}
+    F -->|No| E
+    F -->|Yes| G["Step 5: Create & Submit"]
+    G --> G1["Build JSON payload"]
+    G1 --> G2["Draft expense"]
+    G2 --> G3["Update wire setup"]
+    G3 --> G4["Prepare"]
+    G4 --> G5["Submit"]
+    G5 --> G6["Verify journals"]
+    G6 --> H["End"]
+
+    style C fill:#fff9c4
+    style D fill:#fff9c4
+    style E fill:#fff9c4
+    style G fill:#ffeb3b
+    style H fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>Ingestion:</strong> Path 2a (workflow batch fetch) or Path 2b (direct upload)</div>
+                <div class="legend-item"><strong>Red Flags:</strong> New vendor, duplicate, >50% variance, no W-9, no bank accounts</div>
+                <div class="legend-item"><strong>Shell Chain:</strong> Draft → Update → Prepare → Submit in one && chain</div>
+                <div class="legend-item"><strong>Field Names:</strong> Draft uses payment_processing_date, Update uses processing_date</div>
+            </div>
+        </div>
+
+        <!-- Skill 8: Visual Allocations -->
+        <div class="content">
+            <h2 class="skill-title">Skill 8: Visual Allocations</h2>
+            <p class="skill-description">Read-only Sankey diagram showing payment flow</p>
+            <div class="mermaid">
+graph TD
+    A["Step 1: Locate Expense"] --> B{Allocations<br/>Empty?}
+    B -->|Yes| C["Stop: Nothing"]
+    B -->|No| D["Step 2: Build Sankey"]
+    D --> E["Layer 1: Recipient"]
+    E --> E1["Vendor name"]
+    E1 --> F["Layer 2: Payers"]
+    F --> F1["Bank accounts"]
+    F1 --> G["Layer 3: Owing Entities"]
+    G --> G1{IC Allocations?}
+    G1 -->|Yes| G2["Create per entity"]
+    G1 -->|No| G3["Mirror payer"]
+    G2 --> H["Step 3: Render HTML"]
+    G3 --> H
+    H --> H1["Plotly Sankey diagram"]
+    H1 --> H2["Hover GL accounts"]
+    H2 --> I["End"]
+
+    style E fill:#c8e6c9
+    style F fill:#c8e6c9
+    style G fill:#c8e6c9
+    style H fill:#fff9c4
+    style I fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>3-Layer Sankey:</strong> Recipient (vendor) → Payers (banks) → Owing Entities (funds)</div>
+                <div class="legend-item"><strong>IC vs. Direct:</strong> Intercompany creates multiple entity nodes; direct mirrors payer</div>
+                <div class="legend-item"><strong>Colors:</strong> Recipient #F8D2D8, Payer #C0D1E9, Owing #ADDFD9 or #C0D1E9</div>
+                <div class="legend-item"><strong>Auto-Invoke:</strong> Only if >1 payer OR >1 owing entity (skip simple)</div>
+            </div>
+        </div>
+
+        <!-- Skill 9: Core CRUD -->
+        <div class="content">
+            <h2 class="skill-title">Skill 9: Expense Core</h2>
+            <p class="skill-description">CRUD operations with 5 steps for managing expenses</p>
+            <div class="mermaid">
+graph TD
+    A["Step 1: Identify Firm"] --> B["Step 2: List Expenses"]
+    B --> B1["Apply filters"]
+    B1 --> B2["Display table"]
+    B2 --> C["Step 3: View Workflow"]
+    C --> C1["Get workflow"]
+    C1 --> C2["List attachments"]
+    C2 --> C3["Download PDF"]
+    C3 --> C4["Read messages"]
+    C4 --> D["Step 4: Create Draft"]
+    D --> D1["Build payload"]
+    D1 --> D2["Gather vendors"]
+    D2 --> D3["Gather accounts"]
+    D3 --> D4["Create expense"]
+    D4 --> E["Step 5: Update"]
+    E --> E1["Fetch-then-merge"]
+    E1 --> E2["Update fields"]
+    E2 --> F["End"]
+
+    style B fill:#e3f2fd
+    style C fill:#e3f2fd
+    style D fill:#fff9c4
+    style E fill:#fff9c4
+    style F fill:#c8e6c9
+            </div>
+            <div class="legend">
+                <div class="legend-item"><strong>Two-Step Lookup:</strong> Firm name → UUID for all commands</div>
+                <div class="legend-item"><strong>Filters:</strong> limit, states, vendor-ids, date-range, fund-uuid, expense-ids</div>
+                <div class="legend-item"><strong>Field Names:</strong> Draft uses payment_processing_date, Update uses processing_date</div>
+                <div class="legend-item"><strong>Errors:</strong> 404 not found, 400 invalid, 403 permissions, 422 business rule</div>
+            </div>
+        </div>
+
+        <footer>
+            <p>FA-Expenses Plugin: Complete User Flow Diagrams for All 9 Skills</p>
+            <p>Generated from comprehensive skill documentation | Last updated: 2026-04-09</p>
+        </footer>
+    </div>
+
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'default', logLevel: 'fatal' });
+
+        function switchTab(index) {
+            const contents = document.querySelectorAll('.content');
+            const buttons = document.querySelectorAll('.tab-button');
+
+            contents.forEach(content => content.classList.remove('active'));
+            buttons.forEach(button => button.classList.remove('active'));
+
+            contents[index].classList.add('active');
+            buttons[index].classList.add('active');
+        }
+    </script>
+</body>
+</html>

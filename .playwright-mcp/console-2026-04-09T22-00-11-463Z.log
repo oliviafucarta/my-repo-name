@@ -1,0 +1,2 @@
+[     394ms] [WARNING]   WARN  [Statsig] Attempting to retrieve a StatsigClient but none was set. @ https://www.figma.com/_netlify/_next/static/chunks/3914-b1fc57d56072fcdc.js:4
+[    1055ms] [LOG] Running frontend commit fbc2e67b2b63357b96d1da7a9bd2c22a359d000d @ https://www.figma.com/login_iframe?locale=en-us&type=insert&autofocus=false&form_state=sign_in:454

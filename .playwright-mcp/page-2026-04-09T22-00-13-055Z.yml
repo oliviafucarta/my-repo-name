@@ -1,0 +1,777 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - alertdialog "Cookie Consent" [ref=e3]:
+      - paragraph [ref=e5]:
+        - text: This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
+        - link "privacy policy." [ref=e6]:
+          - /url: https://www.figma.com/privacy/
+        - strong [ref=e7]: "California Residents:"
+        - text: learn how personal information is
+        - link "collected" [ref=e8]:
+          - /url: https://www.figma.com/privacy/#ca-notice
+        - text: ", including how it is"
+        - link "used" [ref=e9]:
+          - /url: https://www.figma.com/privacy/#purpose
+        - text: ", whether it is"
+        - link "“sold” or “shared”" [ref=e10]:
+          - /url: https://www.figma.com/privacy/#ca-notice
+        - text: ", and how long it is"
+        - link "retained" [ref=e11]:
+          - /url: https://www.figma.com/privacy/#retention
+        - text: .
+      - button "Opt-Out" [ref=e12]:
+        - generic [ref=e13]:
+          - img
+          - text: Opt-Out
+      - button "Dismiss" [ref=e14]:
+        - img [ref=e15]
+    - link "Skip to main content" [ref=e17]:
+      - /url: "#main"
+      - paragraph [ref=e18]: Skip to main content
+    - banner [ref=e20]:
+      - generic [ref=e21]:
+        - link "Homepage" [ref=e22]:
+          - /url: https://www.figma.com/
+          - img "Homepage" [ref=e23]
+        - generic [ref=e29]:
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - link "Log in" [ref=e32]:
+                - /url: https://www.figma.com/login
+                - generic [ref=e33]: Log in
+            - listitem [ref=e34]:
+              - link "Contact sales" [ref=e35]:
+                - /url: https://www.figma.com/contact/
+                - generic [ref=e36]:
+                  - img
+                  - text: Contact sales
+            - listitem [ref=e37]:
+              - link "Get started for free" [ref=e38]:
+                - /url: https://www.figma.com/signup
+                - generic [ref=e39]:
+                  - img
+                  - text: Get started for free
+          - navigation "Main" [ref=e40]:
+            - button "Open navigation menu" [ref=e41]:
+              - img [ref=e42]
+    - main [ref=e44]:
+      - region "Make anything possible, all in Figma" [ref=e45]:
+        - heading "Make anything possible, all in Figma" [level=1] [ref=e46]
+        - region [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e50]:
+              - group "Slide 1 of 8" [ref=e51]:
+                - article "Make anything possible, all in Figma" [ref=e53]:
+                  - iframe [ref=e57]:
+                    
+              - group [ref=e58]:
+                - article [ref=e60]:
+                  - iframe [ref=e64]:
+                    
+              - group [ref=e65]:
+                - article [ref=e67]:
+                  - iframe [ref=e71]:
+                    
+              - group [ref=e72]:
+                - article [ref=e74]:
+                  - iframe [ref=e78]:
+                    
+              - group [ref=e79]:
+                - article [ref=e81]:
+                  - iframe [ref=e85]:
+                    
+              - group [ref=e86]:
+                - article [ref=e88]:
+                  - iframe [ref=e92]:
+                    
+              - group [ref=e93]:
+                - article [ref=e95]:
+                  - iframe [ref=e99]:
+                    
+              - group [ref=e100]:
+                - article [ref=e102]:
+                  - iframe [ref=e106]:
+                    
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - generic [ref=e111]: Make anything possible, all in Figma
+                - generic [ref=e112]: Make any
+              - link "Get started" [ref=e113]:
+                - /url: https://www.figma.com/signup
+                - generic [ref=e114]: Get started
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - status [ref=e117]: Slide 1 of 8
+                - text: 1 of 8
+              - group "Slide controls" [ref=e118]:
+                - button "Previous slide" [ref=e119]:
+                  - img [ref=e120]
+                - button "pause" [ref=e122]:
+                  - img [ref=e123]
+                  - img [ref=e126]
+                - button "Next slide" [ref=e128]:
+                  - img [ref=e129]
+        - paragraph [ref=e133]: Figma lets you turn big ideas into real products. Brainstorm, design, and build with your team.
+      - generic [ref=e135]:
+        - list "Logo marquee" [ref=e136]:
+          - listitem [ref=e137]:
+            - img "AirBnb" [ref=e138]
+          - listitem [ref=e139]:
+            - img "Atlassian" [ref=e140]
+          - listitem [ref=e141]:
+            - img "Dropbox" [ref=e142]
+          - listitem [ref=e143]:
+            - img "Duolingo" [ref=e144]
+          - listitem [ref=e145]:
+            - img "GitHub" [ref=e146]
+          - listitem [ref=e147]:
+            - img "Microsoft" [ref=e148]
+          - listitem [ref=e149]:
+            - img "Netflix" [ref=e150]
+          - listitem [ref=e151]:
+            - img "The New York Times" [ref=e152]
+          - listitem [ref=e153]:
+            - img "Pentagram" [ref=e154]
+          - listitem [ref=e155]:
+            - img "Slack" [ref=e156]
+          - listitem [ref=e157]:
+            - img "Stripe" [ref=e158]
+          - listitem [ref=e159]:
+            - img "Zoom" [ref=e160]
+        - list [ref=e161]:
+          - listitem [ref=e162]:
+            - img [ref=e163]
+          - listitem [ref=e164]:
+            - img [ref=e165]
+          - listitem [ref=e166]:
+            - img [ref=e167]
+          - listitem [ref=e168]:
+            - img [ref=e169]
+          - listitem [ref=e170]:
+            - img [ref=e171]
+          - listitem [ref=e172]:
+            - img [ref=e173]
+          - listitem [ref=e174]:
+            - img [ref=e175]
+          - listitem [ref=e176]:
+            - img [ref=e177]
+          - listitem [ref=e178]:
+            - img [ref=e179]
+          - listitem [ref=e180]:
+            - img [ref=e181]
+          - listitem [ref=e182]:
+            - img [ref=e183]
+          - listitem [ref=e184]:
+            - img [ref=e185]
+        - list [ref=e186]:
+          - listitem [ref=e187]:
+            - img [ref=e188]
+          - listitem [ref=e189]:
+            - img [ref=e190]
+          - listitem [ref=e191]:
+            - img [ref=e192]
+          - listitem [ref=e193]:
+            - img [ref=e194]
+          - listitem [ref=e195]:
+            - img [ref=e196]
+          - listitem [ref=e197]:
+            - img [ref=e198]
+          - listitem [ref=e199]:
+            - img [ref=e200]
+          - listitem [ref=e201]:
+            - img [ref=e202]
+          - listitem [ref=e203]:
+            - img [ref=e204]
+          - listitem [ref=e205]:
+            - img [ref=e206]
+          - listitem [ref=e207]:
+            - img [ref=e208]
+          - listitem [ref=e209]:
+            - img [ref=e210]
+        - list [ref=e211]:
+          - listitem [ref=e212]:
+            - img [ref=e213]
+          - listitem [ref=e214]:
+            - img [ref=e215]
+          - listitem [ref=e216]:
+            - img [ref=e217]
+          - listitem [ref=e218]:
+            - img [ref=e219]
+          - listitem [ref=e220]:
+            - img [ref=e221]
+          - listitem [ref=e222]:
+            - img [ref=e223]
+          - listitem [ref=e224]:
+            - img [ref=e225]
+          - listitem [ref=e226]:
+            - img [ref=e227]
+          - listitem [ref=e228]:
+            - img [ref=e229]
+          - listitem [ref=e230]:
+            - img [ref=e231]
+          - listitem [ref=e232]:
+            - img [ref=e233]
+          - listitem [ref=e234]:
+            - img [ref=e235]
+      - generic [ref=e237]:
+        - heading "Prompt, code, and design from first idea to final product" [level=2] [ref=e239]
+        - generic [ref=e244]:
+          - tablist [ref=e245]:
+            - tab "Prompt" [selected] [ref=e246]
+            - tab "Design" [ref=e247]
+            - tab "Draw" [ref=e248]
+            - tab "Build" [ref=e249]
+            - tab "Publish" [ref=e250]
+            - tab "Promote" [ref=e251]
+            - tab "Jam" [ref=e252]
+            - tab "Present" [ref=e253]
+          - tabpanel "Prompt" [ref=e255]:
+            - paragraph [ref=e256]: Prompt to code anything you can imagine with AI.
+            - link "Explore Figma Make" [ref=e257]:
+              - /url: https://www.figma.com/make/
+              - generic [ref=e258]:
+                - img
+                - text: Explore Figma Make
+      - figure "Perplexity logo Henry Modisett Head of Design" [ref=e261]:
+        - generic [ref=e262]:
+          - img [ref=e263]
+          - blockquote [ref=e266]:
+            - paragraph [ref=e268]: Figma helps us paint the north star for the whole company. It keeps everyone aligned and excited.
+        - generic [ref=e269]:
+          - img "Perplexity logo" [ref=e270]
+          - paragraph [ref=e275]:
+            - generic [ref=e276]: Henry Modisett
+            - generic [ref=e277]: Head of Design
+      - generic [ref=e279]:
+        - heading "Bring everyone together with systems that scale" [level=2] [ref=e281]
+        - generic [ref=e282]:
+          - generic [ref=e283]:
+            - 'img "A UI design interface showing card components for a travel app. The left side displays icon sets and two card templates: a \"Card/Travel\" component showing a JFK flight (13:10p → 11:5, non-stop, Round trip $12) and a \"Card/Activity\" component below it. The right sidebar shows a color library with various background and text color options including dark, light, lime, gold, and neon variants." [ref=e284]'
+            - 'img "A UI design interface showing card components for a travel app. The left side displays icon sets and two card templates: a \"Card/Travel\" component showing a JFK flight (13:10p → 11:5, non-stop, Round trip $12) and a \"Card/Activity\" component below it. The right sidebar shows a color library with various background and text color options including dark, light, lime, gold, and neon variants."'
+            - generic [ref=e285]:
+              - heading "Share libraries and design systems across teams." [level=3] [ref=e286]
+              - paragraph [ref=e287]: Create reusable components, variables, and brand assets to keep your entire organization building with the same visual language.
+            - link "Explore design systems" [ref=e288]:
+              - /url: https://www.figma.com/design-systems/
+              - generic [ref=e289]:
+                - img
+                - text: Explore design systems
+          - generic [ref=e290]:
+            - img "Multiple assets surrounding button to \"Export assets\"" [ref=e291]
+            - img "Multiple assets surrounding button to \"Export assets\""
+            - generic [ref=e292]:
+              - heading "Unlock your team with on-brand templates." [level=3] [ref=e293]
+              - paragraph [ref=e294]: Share templates with your organization so anyone can quickly create social media assets, display ads, one-pagers, and more.
+            - link "Explore Figma Buzz" [ref=e295]:
+              - /url: https://www.figma.com/buzz/
+              - generic [ref=e296]:
+                - img
+                - text: Explore Figma Buzz
+          - generic [ref=e297]:
+            - img "Screenshot of a web design interface showing a museum website with artwork displays on the left and a CSS development panel on the right. Pink cursors labeled \"Rico\" and \"Jane\" indicate multiple users collaborating on the design." [ref=e298]
+            - img "Screenshot of a web design interface showing a museum website with artwork displays on the left and a CSS development panel on the right. Pink cursors labeled \"Rico\" and \"Jane\" indicate multiple users collaborating on the design."
+            - generic [ref=e299]:
+              - heading "Create one source of truth for devs and designers." [level=3] [ref=e300]
+              - paragraph [ref=e301]: Get specs, annotations, and code snippets in one dedicated space with Dev Mode.
+            - link "Explore Dev Mode" [ref=e302]:
+              - /url: https://www.figma.com/dev-mode/
+              - generic [ref=e303]:
+                - img
+                - text: Explore Dev Mode
+      - generic [ref=e305]:
+        - heading "Ship products, any way you want" [level=2] [ref=e307]
+        - generic [ref=e309]:
+          - generic [ref=e310]:
+            - heading "Turn Figma context into code" [level=3] [ref=e311]:
+              - button "Turn Figma context into code" [expanded] [ref=e312]:
+                - img
+                - generic [ref=e313]: Turn Figma context into code
+            - region "Turn Figma context into code" [ref=e314]:
+              - paragraph [ref=e315]: Our Figma MCP server lets you bring Figma context directly into your agentic coding tools.
+              - link "Explore Figma MCP" [ref=e316]:
+                - /url: https://www.figma.com/dev-mode/
+                - generic [ref=e317]:
+                  - img
+                  - text: Explore Figma MCP
+              - img "Screenshot of a design-to-code interface showing completed API calls on the left and a user profile page for Julia Simmons on the right, displaying her location, membership details, and recent research activity." [ref=e319]
+          - heading "Publish custom websites—with or without code" [level=3] [ref=e321]:
+            - button "Publish custom websites—with or without code" [ref=e322]:
+              - generic [ref=e323]: Publish custom websites—with or without code
+          - heading "Ship products faster with AI" [level=3] [ref=e325]:
+            - button "Ship products faster with AI" [ref=e326]:
+              - generic [ref=e327]: Ship products faster with AI
+      - figure "GitHub Diana Mounter Head of Design" [ref=e331]:
+        - generic [ref=e332]:
+          - img [ref=e333]
+          - blockquote [ref=e336]:
+            - paragraph [ref=e338]: Nearly everything that designers and developers need is available in Figma.
+        - generic [ref=e339]:
+          - img "GitHub" [ref=e340]
+          - paragraph [ref=e345]:
+            - generic [ref=e346]: Diana Mounter
+            - generic [ref=e347]: Head of Design
+      - region "Explore what people are making" [ref=e348]:
+        - generic [ref=e349]:
+          - heading "Explore what people are making" [level=2] [ref=e351]
+          - list [ref=e352]:
+            - listitem [ref=e353]:
+              - article "Virtual Teleportation Portal App" [ref=e354]:
+                - link "Interface for a \"Quantum Portal Dimensional Transport System\" showing current location coordinates, transport and profile buttons, and a circular map with destination cities like London, San Francisco, Tokyo, and Sydney marked on a purple starfield background. Interface for a \"Quantum Portal Dimensional Transport System\" showing current location coordinates, transport and profile buttons, and a circular map with destination cities like London, San Francisco, Tokyo, and Sydney marked on a purple starfield background. Virtual Teleportation Portal App" [ref=e356]:
+                  - /url: https://humid-team-14068564.figma.site/
+                  - generic [ref=e357]:
+                    - img "Interface for a \"Quantum Portal Dimensional Transport System\" showing current location coordinates, transport and profile buttons, and a circular map with destination cities like London, San Francisco, Tokyo, and Sydney marked on a purple starfield background." [ref=e358]
+                    - img "Interface for a \"Quantum Portal Dimensional Transport System\" showing current location coordinates, transport and profile buttons, and a circular map with destination cities like London, San Francisco, Tokyo, and Sydney marked on a purple starfield background."
+                  - heading "Virtual Teleportation Portal App" [level=3] [ref=e359]
+                - link "Masaya Takizawa" [ref=e360]:
+                  - /url: https://www.linkedin.com/in/masaya-takizawa/
+                  - generic [ref=e361]:
+                    - generic [ref=e362]:
+                      - img
+                    - generic [ref=e363]: Masaya Takizawa
+            - listitem [ref=e364]:
+              - article "Bubbles Design System" [ref=e365]:
+                - link "Website homepage for Bubbles Design System showing dark teal interface with navigation menu, project title, description of the experimental Figma-based design system, and decorative outlined bubble graphics in the background. Website homepage for Bubbles Design System showing dark teal interface with navigation menu, project title, description of the experimental Figma-based design system, and decorative outlined bubble graphics in the background. Bubbles Design System" [ref=e367]:
+                  - /url: https://plank-wafer-56551407.figma.site/
+                  - generic [ref=e368]:
+                    - img "Website homepage for Bubbles Design System showing dark teal interface with navigation menu, project title, description of the experimental Figma-based design system, and decorative outlined bubble graphics in the background." [ref=e369]
+                    - img "Website homepage for Bubbles Design System showing dark teal interface with navigation menu, project title, description of the experimental Figma-based design system, and decorative outlined bubble graphics in the background."
+                  - heading "Bubbles Design System" [level=3] [ref=e370]
+                - link "Raul Marin Calleja" [ref=e371]:
+                  - /url: https://www.youtube.com/@RaulMarin_Figma
+                  - generic [ref=e372]:
+                    - generic [ref=e373]:
+                      - img
+                    - generic [ref=e374]: Raul Marin Calleja
+            - listitem [ref=e375]:
+              - article "Virtual Graffiti Wall" [ref=e376]:
+                - link "Digital graffiti application interface showing a black spray-painted signature on a white brick wall background, with control sliders for spray size and density, and a palette of colored spray paint cans at the bottom. Digital graffiti application interface showing a black spray-painted signature on a white brick wall background, with control sliders for spray size and density, and a palette of colored spray paint cans at the bottom. Virtual Graffiti Wall" [ref=e378]:
+                  - /url: https://flow-reach-66060738.figma.site/
+                  - generic [ref=e379]:
+                    - img "Digital graffiti application interface showing a black spray-painted signature on a white brick wall background, with control sliders for spray size and density, and a palette of colored spray paint cans at the bottom." [ref=e380]
+                    - img "Digital graffiti application interface showing a black spray-painted signature on a white brick wall background, with control sliders for spray size and density, and a palette of colored spray paint cans at the bottom."
+                  - heading "Virtual Graffiti Wall" [level=3] [ref=e381]
+                - link "Seungmee Lee" [ref=e382]:
+                  - /url: https://x.com/smee_leee
+                  - generic [ref=e383]:
+                    - generic [ref=e384]:
+                      - img
+                    - generic [ref=e385]: Seungmee Lee
+            - listitem [ref=e386]:
+              - article "Pixel Editor" [ref=e387]:
+                - link "pixel interface with a colorpicker and a pixelated flower shape pixel interface with a colorpicker and a pixelated flower shape Pixel Editor" [ref=e389]:
+                  - /url: https://red-drop-56077636.figma.site/
+                  - generic [ref=e390]:
+                    - img "pixel interface with a colorpicker and a pixelated flower shape" [ref=e391]
+                    - img "pixel interface with a colorpicker and a pixelated flower shape"
+                  - heading "Pixel Editor" [level=3] [ref=e392]
+                - link "Ayaneshu Bhardwaj" [ref=e393]:
+                  - /url: https://x.com/ayaneshu_
+                  - generic [ref=e394]:
+                    - generic [ref=e395]:
+                      - img
+                    - generic [ref=e396]: Ayaneshu Bhardwaj
+            - listitem [ref=e397]:
+              - article "Cursor Images" [ref=e398]:
+                - link "four overlapping images of a person next to a car, a motorcycle, a person wearing a vr headset, and a drone four overlapping images of a person next to a car, a motorcycle, a person wearing a vr headset, and a drone Cursor Images" [ref=e400]:
+                  - /url: https://cozy-many-34862688.figma.site/
+                  - generic [ref=e401]:
+                    - img "four overlapping images of a person next to a car, a motorcycle, a person wearing a vr headset, and a drone" [ref=e402]
+                    - img "four overlapping images of a person next to a car, a motorcycle, a person wearing a vr headset, and a drone"
+                  - heading "Cursor Images" [level=3] [ref=e403]
+                - link "Gui Seiz" [ref=e404]:
+                  - /url: https://x.com/guiseiz
+                  - generic [ref=e405]:
+                    - generic [ref=e406]:
+                      - img
+                    - generic [ref=e407]: Gui Seiz
+            - listitem [ref=e408]:
+              - article "Pattern Generator" [ref=e409]:
+                - link "a pattern generator with sliders and toggles to adjust the preview of the pattern a pattern generator with sliders and toggles to adjust the preview of the pattern Pattern Generator" [ref=e411]:
+                  - /url: https://acorn-score-69235084.figma.site/
+                  - generic [ref=e412]:
+                    - img "a pattern generator with sliders and toggles to adjust the preview of the pattern" [ref=e413]
+                    - img "a pattern generator with sliders and toggles to adjust the preview of the pattern"
+                  - heading "Pattern Generator" [level=3] [ref=e414]
+                - link "Benjamin Leonard" [ref=e415]:
+                  - /url: https://x.com/lenjaminbeonard
+                  - generic [ref=e416]:
+                    - generic [ref=e417]:
+                      - img
+                    - generic [ref=e418]: Benjamin Leonard
+            - listitem [ref=e419]:
+              - article "Flower Catcher" [ref=e420]:
+                - link "a basket catching flowers at the bottom with time and score a basket catching flowers at the bottom with time and score Flower Catcher" [ref=e422]:
+                  - /url: https://rail-pure-70234454.figma.site
+                  - generic [ref=e423]:
+                    - img "a basket catching flowers at the bottom with time and score" [ref=e424]
+                    - img "a basket catching flowers at the bottom with time and score"
+                  - heading "Flower Catcher" [level=3] [ref=e425]
+                - link "Nayli C. Naza" [ref=e426]:
+                  - /url: https://x.com/karyanayli
+                  - generic [ref=e427]:
+                    - generic [ref=e428]:
+                      - img
+                    - generic [ref=e429]: Nayli C. Naza
+            - listitem [ref=e430]:
+              - article "Earworm Studio" [ref=e431]:
+                - link "Screenshot of Earworm Studio drum machine interface with dark theme. Shows instrument tabs at top (Synth selected in green), volume/duration controls, a 6x16 step sequencer grid with several green activated steps forming a beat pattern, and playback controls with 120 BPM tempo setting. Screenshot of Earworm Studio drum machine interface with dark theme. Shows instrument tabs at top (Synth selected in green), volume/duration controls, a 6x16 step sequencer grid with several green activated steps forming a beat pattern, and playback controls with 120 BPM tempo setting. Earworm Studio" [ref=e433]:
+                  - /url: https://care-dress-83235113.figma.site/
+                  - generic [ref=e434]:
+                    - img "Screenshot of Earworm Studio drum machine interface with dark theme. Shows instrument tabs at top (Synth selected in green), volume/duration controls, a 6x16 step sequencer grid with several green activated steps forming a beat pattern, and playback controls with 120 BPM tempo setting." [ref=e435]
+                    - img "Screenshot of Earworm Studio drum machine interface with dark theme. Shows instrument tabs at top (Synth selected in green), volume/duration controls, a 6x16 step sequencer grid with several green activated steps forming a beat pattern, and playback controls with 120 BPM tempo setting."
+                  - heading "Earworm Studio" [level=3] [ref=e436]
+                - link "Holly Li" [ref=e437]:
+                  - /url: https://thisishollyli.com/
+                  - generic [ref=e438]:
+                    - generic [ref=e439]:
+                      - img
+                    - generic [ref=e440]: Holly Li
+          - link "Explore more" [ref=e442]:
+            - /url: https://www.figma.com/gallery/
+            - generic [ref=e443]:
+              - img
+              - text: Explore more
+      - link "Get started for free" [ref=e448]:
+        - /url: https://www.figma.com/signup?locale=en-us
+        - generic [ref=e449]:
+          - img
+          - text: Get started for free
+      - generic [ref=e451]:
+        - heading "Start with a template. Make just about anything." [level=2] [ref=e453]
+        - link "Explore all templates" [ref=e455]:
+          - /url: https://www.figma.com/community/
+          - generic [ref=e456]:
+            - img
+            - text: Explore all templates
+        - region "Community templates" [ref=e458]:
+          - generic [ref=e459]:
+            - generic [ref=e460]:
+              - status [ref=e461]: Slide 1 of 10
+              - text: 1 of 10
+            - group "Slide controls" [ref=e462]:
+              - button "Previous slide" [ref=e463]:
+                - img [ref=e464]
+              - button "Next slide" [ref=e466]:
+                - img [ref=e467]
+          - generic [ref=e471]:
+            - group "Websites" [ref=e472]:
+              - link "Websites Responsive web design mockup for Etran money transfer service showing mobile and desktop versions with green branding, \"Money Transfers Made Simple\" headline, and notifications displayed across multiple devices. Responsive web design mockup for Etran money transfer service showing mobile and desktop versions with green branding, \"Money Transfers Made Simple\" headline, and notifications displayed across multiple devices." [ref=e473]:
+                - /url: https://www.figma.com/community/website-templates?editor_type=sites
+                - generic [ref=e474]:
+                  - heading "Websites" [level=3] [ref=e476]
+                  - img "Responsive web design mockup for Etran money transfer service showing mobile and desktop versions with green branding, \"Money Transfers Made Simple\" headline, and notifications displayed across multiple devices." [ref=e477]
+                  - img "Responsive web design mockup for Etran money transfer service showing mobile and desktop versions with green branding, \"Money Transfers Made Simple\" headline, and notifications displayed across multiple devices."
+            - group [ref=e478]:
+              - link [ref=e479]:
+                - /url: https://www.figma.com/community/social-media-templates?editor_type=buzz
+                - generic [ref=e480]:
+                  - heading [level=3] [ref=e482]: Social media
+                  - img [ref=e483]
+                  - img
+            - group [ref=e484]:
+              - link [ref=e485]:
+                - /url: https://www.figma.com/community/mobile-apps
+                - generic [ref=e486]:
+                  - heading [level=3] [ref=e488]: Mobile apps
+                  - img [ref=e489]
+                  - img
+            - group [ref=e490]:
+              - link [ref=e491]:
+                - /url: https://www.figma.com/community/presentations?editor_type=slides
+                - generic [ref=e492]:
+                  - heading [level=3] [ref=e494]: Presentations
+                  - img [ref=e495]
+                  - img
+            - group [ref=e496]:
+              - link [ref=e497]:
+                - /url: https://www.figma.com/community/invitation-templates?editor_type=buzz
+                - generic [ref=e498]:
+                  - heading [level=3] [ref=e500]: Invitations
+                  - img [ref=e501]
+                  - img
+            - group [ref=e502]:
+              - link [ref=e503]:
+                - /url: https://www.figma.com/community/illustrations
+                - generic [ref=e504]:
+                  - heading [level=3] [ref=e506]: Illustrations
+                  - img [ref=e507]
+                  - img
+            - group [ref=e508]:
+              - link [ref=e509]:
+                - /url: https://www.figma.com/community/portfolio-templates
+                - generic [ref=e510]:
+                  - heading [level=3] [ref=e512]: Portfolio templates
+                  - img [ref=e513]
+                  - img
+            - group [ref=e514]:
+              - link [ref=e515]:
+                - /url: https://www.figma.com/community/plugins
+                - generic [ref=e516]:
+                  - heading [level=3] [ref=e518]: Plugins
+                  - img [ref=e519]
+                  - img
+            - group [ref=e520]:
+              - link [ref=e521]:
+                - /url: https://www.figma.com/community/web-ads?editor_type=buzz
+                - generic [ref=e522]:
+                  - heading [level=3] [ref=e524]: Web ads
+                  - img [ref=e525]
+                  - img
+            - group [ref=e526]:
+              - link [ref=e527]:
+                - /url: https://www.figma.com/community/icons
+                - generic [ref=e528]:
+                  - heading [level=3] [ref=e530]: Icons
+                  - img [ref=e531]
+                  - img
+    - contentinfo [ref=e532]:
+      - generic [ref=e533]:
+        - generic [ref=e534]:
+          - link "Homepage" [ref=e535]:
+            - /url: https://www.figma.com/
+            - img [ref=e536]
+          - generic [ref=e538]:
+            - heading "Figma Socials" [level=2] [ref=e539]
+            - list [ref=e540]:
+              - listitem [ref=e541]:
+                - link "X" [ref=e542]:
+                  - /url: https://x.com/figma
+                  - img [ref=e543]
+              - listitem [ref=e545]:
+                - link "YouTube" [ref=e546]:
+                  - /url: https://www.youtube.com/figmadesign
+                  - img [ref=e547]
+              - listitem [ref=e549]:
+                - link "Instagram" [ref=e550]:
+                  - /url: https://www.instagram.com/figma
+                  - img [ref=e551]
+              - listitem [ref=e553]:
+                - link "Facebook" [ref=e554]:
+                  - /url: https://www.facebook.com/figmadesign
+                  - img [ref=e555]
+        - generic [ref=e557]:
+          - generic [ref=e558]:
+            - heading "Product" [level=2] [ref=e559]
+            - list "Product" [ref=e560]:
+              - listitem [ref=e561]:
+                - link "Figma Design" [ref=e562]:
+                  - /url: https://www.figma.com/design/
+              - listitem [ref=e563]:
+                - link "Dev Mode" [ref=e564]:
+                  - /url: https://www.figma.com/dev-mode/
+              - listitem [ref=e565]:
+                - link "FigJam" [ref=e566]:
+                  - /url: https://www.figma.com/figjam/
+              - listitem [ref=e567]:
+                - link "Figma Slides" [ref=e568]:
+                  - /url: https://www.figma.com/slides/
+              - listitem [ref=e569]:
+                - link "Figma Draw" [ref=e570]:
+                  - /url: https://www.figma.com/draw/
+              - listitem [ref=e571]:
+                - link "Figma Buzz Beta" [ref=e572]:
+                  - /url: https://www.figma.com/buzz/
+                  - text: Figma Buzz
+                  - generic [ref=e573]: Beta
+              - listitem [ref=e574]:
+                - link "Figma Sites Beta" [ref=e575]:
+                  - /url: https://www.figma.com/sites/
+                  - text: Figma Sites
+                  - generic [ref=e576]: Beta
+              - listitem [ref=e577]:
+                - link "Figma Make" [ref=e578]:
+                  - /url: https://www.figma.com/make/
+              - listitem [ref=e579]:
+                - link "Figma Weave New" [ref=e580]:
+                  - /url: https://weave.figma.com/
+                  - text: Figma Weave
+                  - generic [ref=e581]: New
+              - listitem [ref=e582]:
+                - link "AI" [ref=e583]:
+                  - /url: https://www.figma.com/ai/
+              - listitem [ref=e584]:
+                - link "Downloads" [ref=e585]:
+                  - /url: https://www.figma.com/downloads/
+              - listitem [ref=e586]:
+                - link "Release notes" [ref=e587]:
+                  - /url: https://www.figma.com/release-notes/
+          - generic [ref=e588]:
+            - heading "Plans" [level=2] [ref=e589]
+            - list "Plans" [ref=e590]:
+              - listitem [ref=e591]:
+                - link "Pricing" [ref=e592]:
+                  - /url: https://www.figma.com/pricing/
+              - listitem [ref=e593]:
+                - link "Enterprise" [ref=e594]:
+                  - /url: https://www.figma.com/enterprise/
+              - listitem [ref=e595]:
+                - link "Organization" [ref=e596]:
+                  - /url: https://www.figma.com/organization/
+              - listitem [ref=e597]:
+                - link "Professional" [ref=e598]:
+                  - /url: https://www.figma.com/professional/
+        - generic [ref=e600]:
+          - heading "Use cases" [level=2] [ref=e601]
+          - list "Use cases" [ref=e602]:
+            - listitem [ref=e603]:
+              - link "UI design" [ref=e604]:
+                - /url: https://www.figma.com/ui-design-tool/
+            - listitem [ref=e605]:
+              - link "UX design" [ref=e606]:
+                - /url: https://www.figma.com/ux-design-tool/
+            - listitem [ref=e607]:
+              - link "Wireframing" [ref=e608]:
+                - /url: https://www.figma.com/wireframe-tool/
+            - listitem [ref=e609]:
+              - link "Diagramming" [ref=e610]:
+                - /url: https://www.figma.com/figjam/diagramming-tool/
+            - listitem [ref=e611]:
+              - link "Prototyping" [ref=e612]:
+                - /url: https://www.figma.com/prototyping/
+            - listitem [ref=e613]:
+              - link "Brainstorming" [ref=e614]:
+                - /url: https://www.figma.com/figjam/brainstorming-tool/
+            - listitem [ref=e615]:
+              - link "Presentation Maker" [ref=e616]:
+                - /url: https://www.figma.com/presentation-maker/
+            - listitem [ref=e617]:
+              - link "Online whiteboard" [ref=e618]:
+                - /url: https://www.figma.com/figjam/online-whiteboard/
+            - listitem [ref=e619]:
+              - link "Strategic planning" [ref=e620]:
+                - /url: https://www.figma.com/figjam/strategic-planning/
+            - listitem [ref=e621]:
+              - link "Mind mapping" [ref=e622]:
+                - /url: https://www.figma.com/figjam/mind-map/
+            - listitem [ref=e623]:
+              - link "Concept map" [ref=e624]:
+                - /url: https://www.figma.com/figjam/concept-map/
+            - listitem [ref=e625]:
+              - link "AI app builder" [ref=e626]:
+                - /url: https://www.figma.com/solutions/ai-app-builder/
+            - listitem [ref=e627]:
+              - link "AI prototype generator" [ref=e628]:
+                - /url: https://www.figma.com/solutions/ai-prototype-generator/
+            - listitem [ref=e629]:
+              - link "AI website builder" [ref=e630]:
+                - /url: https://www.figma.com/solutions/ai-website-builder/
+            - listitem [ref=e631]:
+              - link "AI wireframe generator" [ref=e632]:
+                - /url: https://www.figma.com/solutions/ai-wireframe-generator/
+            - listitem [ref=e633]:
+              - link "Banner maker" [ref=e634]:
+                - /url: https://www.figma.com/solutions/banner-maker/
+            - listitem [ref=e635]:
+              - link "Ad maker" [ref=e636]:
+                - /url: https://www.figma.com/solutions/ad-maker/
+        - generic [ref=e638]:
+          - heading "Resources" [level=2] [ref=e639]
+          - list "Resources" [ref=e640]:
+            - listitem [ref=e641]:
+              - link "Blog" [ref=e642]:
+                - /url: https://www.figma.com/blog/
+            - listitem [ref=e643]:
+              - link "Best practices" [ref=e644]:
+                - /url: https://www.figma.com/best-practices/
+            - listitem [ref=e645]:
+              - link "GIF maker" [ref=e646]:
+                - /url: https://www.figma.com/gif-maker/
+            - listitem [ref=e647]:
+              - link "Gradient Generator" [ref=e648]:
+                - /url: https://www.figma.com/gradient-generator/
+            - listitem [ref=e649]:
+              - link "QR code generator" [ref=e650]:
+                - /url: https://www.figma.com/qr-code-generator/
+            - listitem [ref=e651]:
+              - link "Color wheel" [ref=e652]:
+                - /url: https://www.figma.com/color-wheel/
+            - listitem [ref=e653]:
+              - link "Colors" [ref=e654]:
+                - /url: https://www.figma.com/colors/
+            - listitem [ref=e655]:
+              - link "Color picker" [ref=e656]:
+                - /url: https://www.figma.com/color-picker/
+            - listitem [ref=e657]:
+              - link "Color palettes" [ref=e658]:
+                - /url: https://www.figma.com/color-palettes/
+            - listitem [ref=e659]:
+              - link "Color palette generator" [ref=e660]:
+                - /url: https://www.figma.com/color-palette-generator/
+            - listitem [ref=e661]:
+              - link "Color contrast checker" [ref=e662]:
+                - /url: https://www.figma.com/color-contrast-checker/
+            - listitem [ref=e663]:
+              - link "Font library" [ref=e664]:
+                - /url: https://www.figma.com/fonts/
+            - listitem [ref=e665]:
+              - link "Lorem ipsum generator" [ref=e666]:
+                - /url: https://www.figma.com/lorem-ipsum-generator/
+            - listitem [ref=e667]:
+              - link "Templates" [ref=e668]:
+                - /url: https://www.figma.com/templates/
+            - listitem [ref=e669]:
+              - link "Developers" [ref=e670]:
+                - /url: https://www.figma.com/developers
+            - listitem [ref=e671]:
+              - link "Integrations" [ref=e672]:
+                - /url: https://www.figma.com/product-integrations/
+            - listitem [ref=e673]:
+              - link "Affiliate program" [ref=e674]:
+                - /url: https://www.figma.com/affiliate-program/
+            - listitem [ref=e675]:
+              - link "Resource library" [ref=e676]:
+                - /url: https://www.figma.com/resource-library/
+            - listitem [ref=e677]:
+              - link "Reports and insights" [ref=e678]:
+                - /url: https://www.figma.com/reports/
+            - listitem [ref=e679]:
+              - link "Support" [ref=e680]:
+                - /url: https://help.figma.com/hc/en-us
+            - listitem [ref=e681]:
+              - link "Status" [ref=e682]:
+                - /url: https://status.figma.com/
+            - listitem [ref=e683]:
+              - link "Legal and privacy" [ref=e684]:
+                - /url: https://www.figma.com/legal/
+            - listitem [ref=e685]:
+              - link "Privacy Policy" [ref=e686]:
+                - /url: https://www.figma.com/legal/privacy/
+            - listitem [ref=e687]:
+              - link "Modern slavery statement (UK)" [ref=e688]:
+                - /url: https://static.figma.com/uploads/160c9cb21d6020c9eacaff67ac1450eb05d48c3b
+            - listitem [ref=e689]:
+              - link "Impressum" [ref=e690]:
+                - /url: https://www.figma.com/legal/impressum/
+            - listitem [ref=e691]:
+              - link "Climate disclosure statement" [ref=e692]:
+                - /url: https://static.figma.com/uploads/3920b4eb845c36faafa7706eba7c338036471161
+        - generic [ref=e694]:
+          - heading "Company" [level=2] [ref=e695]
+          - list "Company" [ref=e696]:
+            - listitem [ref=e697]:
+              - link "Events" [ref=e698]:
+                - /url: https://www.figma.com/events-and-webinars/#upcoming-events
+            - listitem [ref=e699]:
+              - link "Customers" [ref=e700]:
+                - /url: https://www.figma.com/customers/
+            - listitem [ref=e701]:
+              - link "Careers" [ref=e702]:
+                - /url: https://www.figma.com/careers/
+            - listitem [ref=e703]:
+              - link "Newsroom" [ref=e704]:
+                - /url: https://www.figma.com/newsroom/
+            - listitem [ref=e705]:
+              - link "Investors" [ref=e706]:
+                - /url: https://investor.figma.com/
+            - listitem [ref=e707]:
+              - link "Figma Ventures" [ref=e708]:
+                - /url: https://www.figma.com/ventures/
+        - generic [ref=e710]:
+          - button "Do Not Sell/Share My Personal Info + Opt-Out" [ref=e711]
+          - separator [ref=e712]
+          - button "Choose a language" [ref=e714]:
+            - generic [ref=e715]:
+              - img [ref=e716]
+              - text: English
+            - img [ref=e719]
+  - alert [ref=e721]

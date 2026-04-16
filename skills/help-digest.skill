@@ -1,0 +1,93 @@
+---
+name: help-digest
+description: |
+  Analyzes the last 7 days of #help-claude Slack activity to identify
+  the top 3 recurring question themes and outputs a one-page summary with
+  high-level recommendations. Runs fully autonomously—no manual steering.
+---
+
+# Help-Claude Weekly Digest — Autonomous Workflow
+
+## Execution Instructions
+
+Execute the following steps in order to generate a weekly digest of #help-claude activity.
+
+### Step 1: Search Slack (#help-claude, Last 7 Days)
+
+Search #help-claude for all messages from the last 7 days using:
+- Channel: `in:#help-claude`
+- Time range: last 7 days
+- Collect all message text and timestamps
+- Handle pagination if needed (use pageToken to iterate)
+
+**Tools**: Use `slack_search_public` to search the channel.
+
+**Success criteria**: Retrieve all messages; note the total count and date range covered.
+
+---
+
+### Step 2: Semantically Cluster Messages into Themes
+
+Analyze all collected Slack messages and:
+1. Identify distinct question/topic themes (e.g., "Setup & Installation", "Connector Troubleshooting", "Security & Authentication", "Skill Building", "Performance", etc.)
+2. Assign each message to its primary theme
+3. Count frequency per theme
+4. Filter: keep only themes with 3+ messages
+5. Rank by frequency (highest first)
+6. Select the **top 3 themes**
+
+**Output format**:
+```
+{
+  "themes": [
+    {
+      "name": "Theme Name",
+      "count": 5,
+      "sample_questions": ["Q1", "Q2", "Q3"]
+    },
+    ...
+  ]
+}
+```
+
+**Success criteria**: At least 3 distinct themes identified, each with 3+ messages. If fewer than 3 themes qualify, note this and still proceed with available themes.
+
+---
+
+### Step 3: Generate One-Page Summary
+
+Compile a concise, scannable summary (markdown format) with:
+
+1. **Header**: "Help-Claude Weekly Digest" + date range (e.g., "Apr 1–7, 2026")
+2. **Top 3 Themes** section:
+   - For each theme: theme name, message count, 1-2 representative questions
+3. **High-Level Recommendations** section:
+   - For each theme: 1-2 specific, actionable bullets on what could help users
+4. **Meta-Patterns** section (if any):
+   - Note recurring patterns like "users don't know which tool to use when X" or repeated confusion points
+
+**Formatting requirements**:
+- Keep scannable (assume 5-minute read)
+- Use bullet points and section headers
+- Always cite specific Slack examples
+- No exhaustive lists—high-level summaries only
+
+---
+
+## Execution Flow Summary
+
+```
+1. slack_search_public(in:#help-claude, last 7 days)
+   ↓
+2. LLM: Cluster messages → identify top 3 themes
+   ↓
+3. LLM: Generate 1-page summary (markdown)
+   ↓
+4. Display summary in chat
+```
+
+---
+
+## Begin Workflow
+
+Execute Step 1 now: Search Slack for all messages in #help-claude from the last 7 days.
